@@ -1,1 +1,1 @@
-Welcome to the PhD19MarekSosnicki wiki!
+Welcome to the AutomatedSearchHelper wiki!
