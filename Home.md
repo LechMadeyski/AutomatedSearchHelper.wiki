@@ -5,3 +5,10 @@ The general idea of the application is following:
 2. Download texts of all found articles and save them in convenient form
 3. Run search in specific scope inside full text
 4. Display results in a way that is easy to analyze
+
+Application is a server based application, but it's intended to be run on personal computer. It is written in python with Flask library used for server code.
+
+* Configuration
+* Input preparation
+* Search query preparation
+* Application usage
