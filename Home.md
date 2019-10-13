@@ -9,6 +9,6 @@ The general idea of the application is following:
 Application is a server based application, but it's intended to be run on personal computer. It is written in python with Flask library used for server code.
 
 * [Configuration](https://github.com/LechMadeyski/PhD19MarekSosnicki/wiki/Configuration)
-* Input preparation
-* Search query preparation
-* Application usage
+* [Input preparation](https://github.com/LechMadeyski/PhD19MarekSosnicki/wiki/Input-preparation)
+* [Search query preparation](https://github.com/LechMadeyski/PhD19MarekSosnicki/wiki/Finder-language)
+* [Application usage](https://github.com/LechMadeyski/PhD19MarekSosnicki/wiki/Application-usage)
