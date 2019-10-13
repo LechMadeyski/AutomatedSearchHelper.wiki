@@ -3,8 +3,9 @@ To download articles Article Search Helper requires a list of DOIs in csv format
 
 Input file format
 ------------------
-
-
+`.csv` shall contain following columns:
+* DOI  - mandatory parameter containing DOIs of articles, if its empty for any article then it would not be processed
+* Link - optional parameter  containing a link to Scopus page of article, will be used to obtain reference info and an Abstract in case of incorrect article text read
 
 Scopus export
 --------------
