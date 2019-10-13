@@ -4,4 +4,4 @@
     * Instalation
     * Proxy configuration
 * [Input preaparation](https://github.com/LechMadeyski/PhD19MarekSosnicki/wiki/Input-preparation)
-* [Query language](https://github.com/LechMadeyski/PhD19MarekSosnicki/wiki/Query-language)
+* [Finder language](https://github.com/LechMadeyski/PhD19MarekSosnicki/wiki/Finder-language)
