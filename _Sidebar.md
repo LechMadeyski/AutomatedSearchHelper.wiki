@@ -2,3 +2,4 @@
 * [Configuration](https://github.com/LechMadeyski/PhD19MarekSosnicki/wiki/Configuration)
 * [Input preaparation](https://github.com/LechMadeyski/PhD19MarekSosnicki/wiki/Input-preparation)
 * [Finder language](https://github.com/LechMadeyski/PhD19MarekSosnicki/wiki/Finder-language)
+* [Application usage](https://github.com/LechMadeyski/PhD19MarekSosnicki/wiki/Application-usage)
