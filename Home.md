@@ -1,1 +1,7 @@
-something
+Automated Search Helper is a tool created to help in Systematic Literature Review process during automated search or papers. Most of search engines (like Scopus) allow to run queries in titles and abstracts of articles, but sometimes it is required to search inside the content of papers, as some information may not be included in abstract and title.
+
+The general idea of the application is following:
+1. Run articles search in wider scope using Scopus engine
+2. Download texts of all found articles and save them in convenient form
+3. Run search in specific scope inside full text
+4. Display results in a way that is easy to analyze
