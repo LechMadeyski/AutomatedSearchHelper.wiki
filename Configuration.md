@@ -27,5 +27,6 @@ Where LOGIN and PASSWORD are credentials to proxy and PAC_SCRIPT is a location o
 # Running server
 
 To run the server one shall first set environment variable `FLASK_APP` to value `ArticlesServer` (set/env for Windows export for Linux) and then run
+
 `$flask run`
 
