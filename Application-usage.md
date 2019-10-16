@@ -7,7 +7,9 @@ Downloading articles may take a long time, even about 30s per article, that's wh
 ### Downloading using scripts
 
 Downloading using scripts is recommended when one intends to download large number of files. To do it you shall type following command:
+
 `$ run_articles_download.py --doi_list=DOI_LIST --output_articles=SERVER_WORKSPACE_DIRECTORY/.server_files/articles`
+
 
 Where DOI_LIST is a `csv` file used for download and `SERVER_WORKSPACE_DIRECTORY` is a directory where `flask run` was called.
 
