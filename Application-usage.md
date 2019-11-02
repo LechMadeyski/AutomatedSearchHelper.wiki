@@ -51,4 +51,4 @@ Second part contains full text of articles, articles are split into sections and
 
 # Generating results
 
-
+To generate results one shall click Generate Results [http://127.0.0.1:5000/results](http://127.0.0.1:5000/results) in navigation panel. This will cause application to prepare output in `csv` format containing Titles, DOIs, Authors and Statuses from each user.
