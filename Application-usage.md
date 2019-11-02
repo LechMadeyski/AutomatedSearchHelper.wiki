@@ -24,3 +24,31 @@ Warning! This may take a long time, and a web browser will show page loading onl
 # Account management
 
 # Viewing articles
+User can view articles in a convenient form.
+
+## List of articles
+One can view articles in a list form under [http://127.0.0.1:5000](http://127.0.0.1:5000)
+
+The list is split into 3 section:
+- Articles in which finder found a match
+- Articles in which finder did not find a match and that were properly read (full text avaliable)
+- Articles in which finder did not find a match and application could not get their full text
+
+Name of each position is a hyperlink to a article view. Next to each article name there is a list of statuses (ACCEPTED/REJECTED/TO BE CHECKED) for each user.
+
+![Index view](images/index_view.png)
+
+## Single article view
+A view of each article has two parts:
+
+First part contains title, authors and other bibliographic information on the left side. On the right side there is a panel for comments and buttons to ACCEPT/REJECT article (availiable for logged users)
+![Index view](images/doi_view1.png)
+
+
+Second part contains full text of articles, articles are split into sections and initially only sections which contains any finder match are expanded. Additionally only sentences and paragraph with matches are expanded. It is possible to see the rest of text using buttons inside text.
+
+![Index view](images/doi_view2.png)
+
+# Generating results
+
+
