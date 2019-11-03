@@ -1,4 +1,4 @@
-Application by default runs on [http://127.0.0.1:5000](http://127.0.0.1:5000)
+Application by default runs on [http://127.0.0.1:5000](http://127.0.0.1:5000) in case of running on external server all links in this instruction must be aligned to server address.
 
 # Downloading articles
 
@@ -23,6 +23,8 @@ Warning! This may take a long time, and a web browser will show page loading onl
 
 # Account management
 
+Users can register under [http://127.0.0.1:5000/register](http://127.0.0.1:5000/register) and login under [http://127.0.0.1:5000/login](http://127.0.0.1:5000/login). Being logged in allows user to add comments and accept/reject articles (to further reading)
+
 # Viewing articles
 User can view articles in a convenient form.
 
@@ -31,7 +33,7 @@ One can view articles in a list form under [http://127.0.0.1:5000](http://127.0.
 
 The list is split into 3 section:
 - Articles in which finder found a match
-- Articles in which finder did not find a match and that were properly read (full text avaliable)
+- Articles in which finder did not find a match and that were properly read (full text available)
 - Articles in which finder did not find a match and application could not get their full text
 
 Name of each position is a hyperlink to a article view. Next to each article name there is a list of statuses (ACCEPTED/REJECTED/TO BE CHECKED) for each user.
