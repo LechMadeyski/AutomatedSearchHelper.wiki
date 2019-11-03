@@ -13,12 +13,14 @@ Downloading using scripts is recommended when one intends to download large numb
 
 Where DOI_LIST is a `csv` file used for download and `SERVER_WORKSPACE_DIRECTORY` is a directory where `flask run` was called.
 
+This will prepare articles text, so that next  you can run finder on them using web-ui without additional overhead for downloading.
+
 ### Downloading using web-ui
 
-To download using web-ui one has to visit [http://127.0.0.1:5000/upload](http://127.0.0.1:5000/upload) and select articles `csv` file and either finder as a txt file or as a text and press `Process Articles`
+To download and run finder using web-ui one has to visit [http://127.0.0.1:5000/upload](http://127.0.0.1:5000/upload) and select articles `csv` file and either finder as a txt file or as a text and press `Process Articles`
 ![Upload view](images/upload_view.png)
 
-Warning! This may take a long time, and a web browser will show page loading only. It is recommended to use this way if it is expected that only few new articles will be downloaded (e.g. after using script)
+Warning! This may take a long time if articles were not already downloaded, and a web browser will show page loading only. It is recommended to use this way to run finder on articles and when it is expected that only few new articles will be downloaded (e.g. after using script)
 
 # Account management
 
