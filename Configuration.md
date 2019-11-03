@@ -11,7 +11,7 @@ Automated Search helper can run on any system which can provide the following:
 
 To install Automated Search Helper one shall clone the repository and then inside the repository run the following command: 
 
-`$python setup.py install`
+`$ python setup.py install`
 
 
 
@@ -20,7 +20,7 @@ To install Automated Search Helper one shall clone the repository and then insid
 To download articles one needs an access to full article texts from supported publishers (e.g. IEEE). Automated Search Helper allows to configure proxy server which provides such access using pac script.
 To configure proxy you shall run the following command:
 
-`$python create_proxy_configuration.py --proxy_login="LOGIN" --proxy_password="PASSWORD" --pac_script=PAC_SCRIPT'
+`$ python create_proxy_configuration.py --proxy_login="LOGIN" --proxy_password="PASSWORD" --pac_script=PAC_SCRIPT'
 
 Where LOGIN and PASSWORD are credentials to proxy and PAC_SCRIPT is a location of script to access proxy server.
 
@@ -28,5 +28,5 @@ Where LOGIN and PASSWORD are credentials to proxy and PAC_SCRIPT is a location o
 
 To run the server one shall first set environment variable `FLASK_APP` to value `ArticlesServer` (set/env for Windows export for Linux) and then run
 
-`$flask run`
+`$ flask run`
 
