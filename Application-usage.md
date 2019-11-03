@@ -15,9 +15,8 @@ Where DOI_LIST is a `csv` file used for download and `SERVER_WORKSPACE_DIRECTORY
 
 ### Downloading using web-ui
 
-To download using web-ui one has to visit [http://127.0.0.1:5000/upload](http://127.0.0.1:5000/upload) and select articles `csv` file and either finder as a txt file or as a text.
+To download using web-ui one has to visit [http://127.0.0.1:5000/upload](http://127.0.0.1:5000/upload) and select articles `csv` file and either finder as a txt file or as a text and press `Process Articles`
 ![Upload view](images/upload_view.png)
-
 
 Warning! This may take a long time, and a web browser will show page loading only. It is recommended to use this way if it is expected that only few new articles will be downloaded (e.g. after using script)
 
