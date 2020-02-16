@@ -32,19 +32,23 @@ User can view articles in a convenient form.
 ## List of articles
 One can view articles in a list form under [http://127.0.0.1:5000](http://127.0.0.1:5000)
 
-The list is split into 3 section:
-- Articles in which finder found a match
+The article can have one of following statuses:
+- Articles in which finder found a match and the article text was properly downloaded
+- Articles in which finder found a match (e.g. in abstract) and the article text could not be downloaded
+- Articles in which finder did not find a match and application could not get their full text because it was not available or some error occurred
+- Articles in which finder did not find a match and download of full text from this publisher is not supported
 - Articles in which finder did not find a match and that were properly read (full text available)
-- Articles in which finder did not find a match and application could not get their full text
+- Articles ignored e.g. some "Proceedings" articles which or articles marked as not related by user
 
-Name of each position is a hyperlink to a article view. Next to each article name there is a list of statuses (ACCEPTED/REJECTED/TO BE CHECKED) for each user.
+User can also expand information about article to see its doi and a list of statuses (ACCEPTED/REJECTED/TO BE CHECKED) for each user.
 
 ![Index view](images/index_view.png)
 
 ## Single article view
 A view of each article has two parts:
 
-First part contains title, authors and other bibliographic information on the left side. On the right side there is a panel for comments and buttons to ACCEPT/REJECT article (availiable for logged users)
+First part contains title, read status, authors and other bibliographic information on the left side. Users can also mark this article as ignored - e.g. because it does not relate to given field.
+On the right side there is a panel for comments and buttons to ACCEPT/REJECT article (availiable for logged users)
 ![Index view](images/doi_view1.png)
 
 
