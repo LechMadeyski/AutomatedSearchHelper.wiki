@@ -14,4 +14,4 @@ Application is a server based application, but it's intended to be run on person
 * [Application usage](https://github.com/LechMadeyski/AutomatedSearchHelper/wiki/Application-usage)
 
 
-The example use case of application with evaluation is presented in [Evaluation](https://github.com/LechMadeyski/AutomatedSearchHelper/wiki/Evaluation-Mutation-Testing-Search).
+The example use case of application with evaluation is presented in [Evaluation](https://github.com/LechMadeyski/AutomatedSearchHelper/wiki/Evaluation).

@@ -3,4 +3,4 @@
 * [Input preaparation](https://github.com/LechMadeyski/AutomatedSearchHelper/wiki/Input-preparation)
 * [Finder language](https://github.com/LechMadeyski/AutomatedSearchHelper/wiki/Finder-language)
 * [Application usage](https://github.com/LechMadeyski/AutomatedSearchHelper/wiki/Application-usage)
-* [Evaluation](https://github.com/LechMadeyski/AutomatedSearchHelper/wiki/Evaluation-Mutation-Testing-Search)
+* [Evaluation](https://github.com/LechMadeyski/AutomatedSearchHelper/wiki/Evaluation)
