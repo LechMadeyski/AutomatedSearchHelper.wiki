@@ -8,10 +8,13 @@ Downloading articles may take a long time, even about 30s per article, that's wh
 
 Downloading using scripts is recommended when one intends to download large number of files. To do it you shall type following command:
 
-`$ run_articles_download.py --doi_list=DOI_LIST --output_articles=SERVER_WORKSPACE_DIRECTORY/.server_files/articles`
+`$ run_articles_download.py --file_type=FILE_TYPE --doi_list=INPUT_FILE --output_articles=SERVER_WORKSPACE_DIRECTORY/.server_files/articles`
 
 
-Where DOI_LIST is a `csv` file used for download and `SERVER_WORKSPACE_DIRECTORY` is a directory where `flask run` was called.
+Where `INPUT_FILE` is a file used for download of given `FILE_TYPE` and `SERVER_WORKSPACE_DIRECTORY` is a directory where `flask run` was called.
+Information about input files can be found in [here](https://github.com/LechMadeyski/AutomatedSearchHelper/wiki/Input-preparation), the `INPUT_FILE` values can be checked by running :
+
+` $ run_articles_download.py --help`
 
 This will prepare articles text, so that next  you can run finder on them using web-ui without additional overhead for downloading.
 

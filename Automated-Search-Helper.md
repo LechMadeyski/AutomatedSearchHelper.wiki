@@ -10,6 +10,7 @@
  	- pip - package manager for python
  	- chrome
  	- chromedriver - for downloading articles purposes
+ 	- tesseract with english language package installed - for OCR of PDFs
 - Instalation
 	- running setup.py
 	- configuring proxy

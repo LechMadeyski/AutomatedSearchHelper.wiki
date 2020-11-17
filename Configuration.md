@@ -5,6 +5,7 @@ Automated Search helper can run on any system which can provide the following:
 - pip - package manager for python
 - chrome - browser is needed on server side because of the way how articles are downloaded
 - chromedriver - used to download webpages from articles publishers
+- tesseract with english language package installed - for OCR of PDFs
 
 
 # Installation
