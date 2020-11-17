@@ -1,12 +1,11 @@
 
 Automated Search Helper supports following digital libraries (DL):
-
-	- IEEE 
-	- ACM
-	- Science Direct
-	- Springer
-	- Willey
-	- Scopus
+- IEEE 
+- ACM
+- Science Direct
+- Springer
+- Willey
+- Scopus
 
 For each of the DLs different input format is supported (for some DLs there are multiple avaliable but only one supported). In following subsections the way of obtaining the input file from each website will be explained.
 To start exporting results from each DL user must first run a search in them.
