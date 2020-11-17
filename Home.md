@@ -12,3 +12,6 @@ Application is a server based application, but it's intended to be run on person
 * [Input preparation](https://github.com/LechMadeyski/AutomatedSearchHelper/wiki/Input-preparation)
 * [Search query preparation](https://github.com/LechMadeyski/AutomatedSearchHelper/wiki/Finder-language)
 * [Application usage](https://github.com/LechMadeyski/AutomatedSearchHelper/wiki/Application-usage)
+
+
+The example use case of application with evaluation is presented in [Evaluation](https://github.com/LechMadeyski/AutomatedSearchHelper/wiki/Evaluation-Mutation-Testing-Search).
